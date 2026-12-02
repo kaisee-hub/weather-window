@@ -14,10 +14,6 @@ Uses the Open-Meteo geocoding and forecast APIs without a key. City matches are 
 
 Use the main controls, try an empty input, and resize the window to a phone width.
 
-## Scope
-
-A small practice project. Data stored in this browser stays on this device; clearing site data removes it.
-
 ## Preview
 
 ![Mobile preview](screenshots/preview.png)
